@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TOKEONETOKA</title>
 
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
     <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
     <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
 
@@ -18,14 +24,14 @@
         <div class="logo">TOKE <br> ONE <br> TOKA</div>
         <div class="footer-logo">
             <div class="com">.COM</div><br>
-            <div>dj . selector . sound curator . performer</div>
+            <div class="career">dj . selector . sound curator</div>
         </div>
 
         <nav class="nav">
+            <a class="nav__link" href="#section_sound">SOUND</a>
+            <a class="nav__link" href="#section_events">EVENTS</a>
             <a class="nav__link" href="">ASSETS</a>
-            <a class="nav__link" href="">SOUND</a>
-            <a class="nav__link" href="">EVENTS</a>
-            <a class="nav__link" href="">CONTACT</a>
+            <a class="nav__link" href="#section_contact">CONTACT</a>
         </nav>
         <div class="hero__left">
             <div class="hero__header">
@@ -44,61 +50,77 @@
         </div>
     </div>
        
-    <div class="sound padding">
+    <div class="sound padding" id="section_sound">
         <h2 class="section__heading">SOUND</h2>
-        <div class="sound__slide sound__slide-1" style="--rot: 8deg;">
-            <div class="sound__header">
-                <h3 class="sound__heading">LIVE@REVERB HARDGROOVE ED. (111325)</h3>
-                <p class="sound__genre">techno</p>  
-            </div>             
-            <div class="sound__img-wrapper">
-                <img class="sound__img" src="/assets/tot-reverb.jpg">
-                <a class="sound__link" href="https://soundcloud.com/tokeonetoka/reverb-hardgroove-edition-111325">listen now →</a>
-            </div>           
-        </div>
-        <div class="sound__slide sound__slide-2" style="--rot: 19deg;">
-            <div class="sound__header">
-                <h3 class="sound__heading">INSOMNIAC Radio: CURRENT#20 ft.TOKEONETOKA</h3>
-                <p class="sound__genre">hard techno</p>  
-            </div>             
-            <div class="sound__img-wrapper">
-                <img class="sound__img" src="/assets/tot-insomniac.jpg">
-                <a class="sound__link" href="">listen now →</a>
-            </div>   
-        </div>
-        <div class="sound__slide sound__slide-3" style="--rot: -19deg;">
-            <div class="sound__header">
-                <h3 class="sound__heading">BURIED://TOKEONETOKA.WAV</h3>
-                <p class="sound__genre">dance . edm</p>  
-            </div>             
-            <div class="sound__img-wrapper">
-                <img class="sound__img" src="/assets/tot-buried-mix.jpg">
-                <a class="sound__link" href="">listen now →</a>
-            </div>   
-        </div>
-        <div class="sound__slide sound__slide-4" style="--rot: 21deg;">
-            <div class="sound__header">
-                <h3 class="sound__heading">LIVE@COG_ALTER (020426)</h3>
-                <p class="sound__genre">hard techno</p>  
-            </div>             
-            <div class="sound__img-wrapper">
-                <img class="sound__img" src="/assets/tot-cog.jpg">
-                <a class="sound__link" href="">listen now →</a>
-            </div>   
-        </div>
-        <div class="sound__slide sound__slide-5" style="--rot: -12deg;">
-            <div class="sound__header">
-                <h3 class="sound__heading">LIVE@SPIN_NIGHTCLUB (010926)</h3>
-                <p class="sound__genre">hard techno</p>  
-            </div>             
-            <div class="sound__img-wrapper">
-                <img class="sound__img" src="/assets/tot-spin.jpg">
-                <a class="sound__link" href="">listen now →</a>
-            </div>   
+        <div class="splide sound__carousel" aria-labelledby="sound-heading">
+            <div class="splide__track">
+                <div class="splide__list">
+                    <div class="splide__slide">
+                        <div class="sound__slide sound__slide-1" style="--rot: 8deg;">
+                            <div class="sound__header">
+                                <h3 class="sound__heading">LIVE@REVERB HARDGROOVE ED. (111325)</h3>
+                                <p class="sound__genre">techno</p>  
+                            </div>             
+                            <div class="sound__img-wrapper">
+                                <img class="sound__img" src="/assets/tot-reverb.jpg">
+                                <a class="sound__link" href="https://soundcloud.com/tokeonetoka/reverb-hardgroove-edition-111325">listen now →</a>
+                            </div>           
+                        </div>
+                    </div>
+                    <div class="splide__slide">
+                        <div class="sound__slide sound__slide-2" style="--rot: 19deg;">
+                            <div class="sound__header">
+                                <h3 class="sound__heading">INSOMNIAC Radio: CURRENT#20 ft.TOKEONETOKA</h3>
+                                <p class="sound__genre">hard techno</p>  
+                            </div>             
+                            <div class="sound__img-wrapper">
+                                <img class="sound__img" src="/assets/tot-insomniac.jpg">
+                                <a class="sound__link" href="">listen now →</a>
+                            </div>   
+                        </div>
+                    </div>
+                    <div class="splide__slide">
+                        <div class="sound__slide sound__slide-3" style="--rot: -19deg;">
+                            <div class="sound__header">
+                                <h3 class="sound__heading">LIVE@FUERZA_EQ (052926)</h3>
+                                <p class="sound__genre">Hardgroove</p>  
+                            </div>             
+                            <div class="sound__img-wrapper">
+                                <img class="sound__img" src="/assets/tot-fuerza-mix.jpg">
+                                <a class="sound__link" href="">listen now →</a>
+                            </div>   
+                        </div>
+                    </div>
+                    <div class="splide__slide">
+                        <div class="sound__slide sound__slide-4" style="--rot: 21deg;">
+                            <div class="sound__header">
+                                <h3 class="sound__heading">LIVE@COG_ALTER (020426)</h3>
+                                <p class="sound__genre">hard techno</p>  
+                            </div>             
+                            <div class="sound__img-wrapper">
+                                <img class="sound__img" src="/assets/tot-cog.jpg">
+                                <a class="sound__link" href="">listen now →</a>
+                            </div>   
+                        </div>
+                    </div>
+                    <div class="splide__slide">
+                        <div class="sound__slide sound__slide-5" style="--rot: -12deg;">
+                            <div class="sound__header">
+                                <h3 class="sound__heading">LIVE@SPIN_NIGHTCLUB (010926)</h3>
+                                <p class="sound__genre">hard techno</p>  
+                            </div>             
+                            <div class="sound__img-wrapper">
+                                <img class="sound__img" src="/assets/tot-spin.jpg">
+                                <a class="sound__link" href="">listen now →</a>
+                            </div>   
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
-    <div class="events padding">
+    <div class="events padding" id="section_events">
         <h2 class="section__heading">EVENTS</h2>
 
         <div class="events__wrapper">
@@ -182,13 +204,15 @@
         </div>
     </div>
 
-    <div class="contact padding">
+    <div class="contact padding" id="section_contact">
         <div class="background-circle-2"></div>
         <div  class="contact__content">
-            <h2 class="section__heading">Let’s Make Noise Together</h2>
-            <p class="section__paragraph">Find me online. Let’s connect.</p>
+            <h2 class="section__heading">LET’S GET IN TOUCH</h2>
+            <p class="section__paragraph">For bookings and collaborations: </p>
             <div class="contact__socials">
-    
+                <a class="contact__social" href="https://www.instagram.com/tokeonetoka/"><img src="/assets/icon-ig.svg"></a>
+                <a class="contact__social" href="https://soundcloud.com/tokeonetoka"><img src="/assets/icon-sc.svg"></a>
+                <a class="contact__social" href=""><img src="/assets/icon-email.svg"></a>
             </div>
         </div>
     </div>
@@ -200,20 +224,22 @@
 </html>
 
 <style>
-    body {
+    html, body {
         background-color: #171717;
         color: #fff;
         font-family: "Inter", sans-serif;
         margin: 0;
         overflow-x: hidden;
-        letter-spacing: -5%;
+        letter-spacing: -2%;
+        scroll-behavior: smooth;
     }
 
     footer {
         padding: 14px 16px 16px 16px;
         background-color: #C1C2BC;
-        color: #000;
+        color: #171717;
         font-size: 14px;
+        font-weight: 700;
         line-height: 1;
     }
 
@@ -330,7 +356,7 @@
 
     .sound {
         position: relative;
-        width: calc(100% - 40px);
+        width: auto;
         height: fit-content;
         min-height: 1000px;
         background-color: #C1C2BC;
@@ -376,7 +402,7 @@
     */
     .sound__slide, .events__event-flyer {
         background-color: #D9D9D9;
-        color: #000;
+        color: #000; 
         cursor: pointer;
         width: 19%;
         box-shadow: 0px 4px 10px 1px rgba(0, 0, 0, 0.25);
@@ -407,14 +433,6 @@
         scale: 1;
         z-index: 1;
     }
-    .sound__slide.is-prev, .sound__slide.is-next {
-        scale: 1.1;
-        z-index: 2;
-    }
-    .sound__slide.is-active {
-        scale: 1.2;
-        z-index: 3;
-    }
     .sound__slide {
         position: absolute;
         z-index: 100;
@@ -442,17 +460,32 @@
         top: 49%;
     }
 
+    .sound__slide-1 { --drift-end: -242px; }
+
+    .sound__slide-3 { --drift-end: -170px; }
+    .sound__slide-2 { --drift-end: -180px; }
+
+    .sound__slide-4 { --drift-end: -85px; }
+    .sound__slide-5 { --drift-end: -70px; }
+
+    @keyframes sound-card-drift {
+    from { translate: 0 12px; }
+    to   { translate: 0 var(--drift-end, -242px); }
+    }
+
+    @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+        .sound__slide {
+            animation: sound-card-drift 1s linear both;
+            animation-timeline: view();
+        }
+    }
+    }
+
     .sound__slide:hover .sound__link {
         opacity: 1;
     }
-/*
-    .sound__slide.is-prev .sound__link, .sound__slide.is-next .sound__link {
-        scale: calc(1/1.1);
-    }
-*/
-    .sound__slide.is-active .sound__link {
-        scale: calc(1/1.2);
-    }
+
     .sound__track {
         overflow: visible;
     }
@@ -495,7 +528,7 @@
     /* EVENT STYLES */
 
     .events {
-        width: calc(100% - 40px);
+        width: auto;
         height: fit-content;
         background-color: #C1C2BC;
         color: #000;
@@ -579,7 +612,7 @@
     /* CONTACT STYLES */
 
     .contact {
-        width: calc(100% - 40px);
+        width: auto;
         height: 80vh;
         background-color: #C1C2BC;
         color: #000;
@@ -609,8 +642,7 @@
     }
 
     .contact .section__paragraph {
-        text-transform: uppercase;
-        font-weight: 700;
+        font-weight: 600;
     }
 
     .sound-cards {
@@ -638,6 +670,31 @@
         box-shadow: 0 18px 35px rgba(0,0,0,0.22);
         filter: brightness(1.02);
     }
+
+    .splide__track {
+        overflow: visible;
+    }
+
+    .contact__socials {
+        display: flex;
+        flex-direction: row;
+        gap: 32px;
+        align-items: center;
+        justify-content: center;
+        margin-top: 32px;
+    }
+
+    @keyframes footer-logo-at-bottom {
+        from { color: #fff; }
+        to   { color: #171717; }
+    }
+
+    @supports (animation-timeline: scroll(root block)) {
+        .footer-logo .career {
+            animation: footer-logo-at-bottom auto steps(1, end) both;
+            animation-timeline: scroll(root block);
+        }
+    }
     
 
     @keyframes shake {
@@ -652,6 +709,225 @@
         80% { transform: translate(-0.5px, -1px) rotate(0.5deg); }
         90% { transform: translate(1px, 1px) rotate(0deg); }
         100% { transform: translate(1px, -1px) rotate(-0.5deg); }
+    }
+
+    @media (max-width: 1250px){
+        .sound__slide {
+            width: 30%;
+        }
+        .events__wrapper {
+            padding-left: 0;
+        }
+        .events__event {
+            grid-template-columns:
+                minmax(0, 1.2fr)
+                minmax(0, 1fr)
+                10rem
+                9rem;
+            gap: clamp(12px, 2vw, 24px);
+            align-items: start;
+            justify-content: start;
+        }
+        .events__event-ticket {
+            box-sizing: border-box;
+            width: 100%;
+            min-width: 0;
+            padding-inline: 12px;
+        }
+        .events__event-host, .events__event-date, .events__event-ticket {
+            font-size: 18px;
+        }
+    }
+
+    @media (max-width: 1024px){
+        .events__event-flyer {
+            display: none;
+        }
+        .logo, .hero-heading, .footer-logo .com, .section__heading {
+            font-size: 48px;
+        }
+        .hero-heading {
+            margin-bottom: 20px;
+            display: none;
+        }
+        .section__heading {
+            margin-top: 0;
+        }
+        .hero__right {
+            top: unset;
+            left: 20px;
+            bottom: 0;
+            transform: none;
+        }
+        .sound__slide {
+            width: 33%;
+        }
+    }
+
+    /* Desktop: position the cards relative to .sound, as before. */
+    @media (min-width: 768px) {
+        .sound__carousel {
+            visibility: visible !important;
+        }
+
+        .sound__carousel,
+        .sound__carousel .splide__track,
+        .sound__carousel .splide__list, 
+        .sound__carousel .splide__slide {
+            display: contents;
+        }
+    }
+
+    /* Mobile: one centered mix, with smaller cards peeking on both sides. */
+    @media (max-width: 767.98px) {
+        .background-circle, .splide__pagination {
+            display: none;
+        }
+        .sound {
+            min-height: 0;
+            margin: 0;
+        }
+        .sound__carousel .splide__track {
+            padding-block: 1rem 1.5rem;
+        }
+        .sound__carousel .sound__slide,
+        .sound__carousel .sound__slide.is-hovered {
+            position: relative;
+            inset: auto;
+            width: 100%;
+            max-width: none;
+            box-sizing: border-box;
+            animation: none;
+            translate: none;
+            transform: scale(0.92);
+            transition: transform 220ms ease;
+        }
+        .sound__carousel .splide__slide.is-active .sound__slide {
+            transform: scale(1) !important;
+        }
+        .sound__carousel .sound__link {
+            opacity: 1;
+        }
+        .sound__carousel .splide__pagination {
+            position: static;
+            margin-top: 0.25rem;
+        }
+        .events__event {
+            grid-template-columns: minmax(0, 1fr) auto;
+            grid-template-areas:         "details details"        "host host"        "date ticket";
+            align-items: center;
+            gap: 10px;
+            padding-block: 20px;
+            border-top: 1px solid #17171755;
+        }
+        .events__event-host {
+            grid-area: host;
+        }
+        .events__event-date {
+            grid-area: date;
+        }
+        .events__event-ticket {
+            grid-area: ticket;
+            position: static;
+            min-width: 0;
+            padding: 12px 16px;
+            font-size: 16px;
+        }
+        .events__event-host, .events__event-date {
+            font-size: 16px;
+        }
+        .events__event-lineup {
+            padding: 8px 0;
+            line-height: 1.4;
+        }
+        .events__wrapper {
+            gap: 0;
+        }
+        .background-circle-2 {
+            display: none;
+        }
+        .contact {
+            background-color: #171717;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .contact__content {
+            position: relative;
+            top: unset;
+            left: unset;
+            transform: none;
+            margin: 0;
+        }
+        .padding {
+            padding: 40px 20px;
+        }
+        .sound__carousel .sound__heading {
+            padding: 8px;
+            font-size: clamp(16px, 3.6vw, 22px);
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+        .sound__carousel .splide__track {
+            padding-block: 1rem 1.5rem 1rem 1rem;
+        }
+        .sound__carousel .sound__link {
+            background: #171717d9;
+            opacity: 1;
+            right: 8px;
+        }
+    }
+    @media (max-width: 480px){
+        .logo, .hero-heading, .footer-logo .com, .section__heading {
+            font-size: 34px;
+        }
+        .logo {
+            line-height: 1;
+        }
+        .nav {
+            display: flex;
+            gap: 8px;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: flex-end;
+        }
+        .hero__left {
+            width: 70%;
+            top: 55%;
+        }
+        .sound {
+            padding: 40px 0;
+        }
+        .contact {
+            height: 65vh;
+        }
+        .contact .section__paragraph {
+            font-size: 16px;
+            font-weight: 400;
+        }
+        .sound .section__heading {
+            margin: 0 20px 24px;
+        }
+        .nav__link {
+            font-size: 15px;
+            text-transform: lowercase;
+            font-weight: 600;
+        }
+        .contact__socials {
+            gap: 24px;
+            margin-top: 24px;
+        }
+        .contact__social {
+            width: 40px;
+            height: 40px;
+        }
+        .contact__social img {
+            width: 100%;
+            height: 100%;
+        }
+        .contact__content .section__heading {
+            font-size: 40px;
+        }
     }
 </style>
 
@@ -835,4 +1111,23 @@
             backgroundCircleTwo.style.left = `${leftPercent}%`;
         }
     })
+
+    new Splide('.sound__carousel', {
+        type: 'loop',
+        perPage: 1,
+        perMove: 1,
+        focus: 'center',
+        padding: '10%',
+        gap: '0.5rem',
+        arrows: false,
+        pagination: true,
+        mediaQuery: 'min',
+        breakpoints: {
+            480: {
+                padding: '17.5%',
+                gap: '20px',
+            },
+            768: { destroy: true },
+        },
+    }).mount();
 </script>
