@@ -35,7 +35,9 @@
         </nav>
         <div class="hero__left">
             <div class="hero__header">
-                <h3 class="sound__heading">ARTIST: TOKEONETOKA</h3>
+                <h3 class="sound__heading" aria-label="ARTIST: TOKEONETOKA">
+                    ARTIST: <span data-artist-name aria-hidden="true">TOKEONETOKA</span>
+                </h3>
             </div>  
             <div class="hero__img-wrapper">
                 <img src="/assets/tot-reverb.jpg">
@@ -952,6 +954,16 @@
             bottom: 20px;
         }
     }
+
+    .hero__header [data-artist-name].is-waiting::after {
+        content: "|";
+        animation: artist-cursor-blink 800ms step-end infinite;
+    }
+
+    @keyframes artist-cursor-blink {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0; }
+    }
 </style>
 
 <script>
@@ -1153,4 +1165,42 @@
             768: { destroy: true },
         },
     }).mount();
+
+    const artistName = document.querySelector('.hero__header [data-artist-name]');
+
+    if (artistName && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const name = artistName.textContent.trim();
+        let length = 0;
+
+        function waitToType() {
+            artistName.textContent = '';
+            artistName.classList.add('is-waiting');
+            setTimeout(typeLetter, 1600);
+        }
+
+        function typeLetter() {
+            artistName.classList.remove('is-waiting');
+            length += 1;
+            artistName.textContent = name.slice(0, length);
+
+            if (length < name.length) {
+                setTimeout(typeLetter, 120);
+            } else {
+                setTimeout(eraseLetter, 2000);
+            }
+        }
+
+        function eraseLetter() {
+            length -= 1;
+            artistName.textContent = name.slice(0, length);
+
+            if (length > 0) {
+                setTimeout(eraseLetter, 70);
+            } else {
+                waitToType();
+            }
+        }
+
+        waitToType();
+    }
 </script>
